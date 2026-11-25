@@ -12,6 +12,8 @@ import communityRoutes from "./routes/communityRoutes.js";
 import cors from "cors";
 
 const app = express();
+
+
 app.use(
   cors({
     origin: [
@@ -30,13 +32,15 @@ app.use("/api/companies", companyRoutes);
 app.use("/api/reports", reportRoutes);
 app.use("/api/community", communityRoutes);
 
-connectDB();
-const PORT = process.env.PORT || 8000;
+
+const PORT = process.env.PORT;
 
 app.get("/", (req, res) => {
   res.send("InterviewIq api is running successfully.");
 });
 
+
 app.listen(PORT, () => {
   console.log(`Server is running on port ${PORT}`);
+  connectDB();
 });
