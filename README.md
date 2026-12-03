@@ -287,10 +287,10 @@ Feel free to check the [issues page](https://github.com/aadarshyadav7439/Intervi
 
 <div align="center">
 
-### **Aadarsh Yadav**
+### **Ashish Jha**
 *Computer Science Engineering Student*
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aadarshyadav7439)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ashishjhahack)
 
 </div>
 
