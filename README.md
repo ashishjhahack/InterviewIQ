@@ -140,7 +140,7 @@ flowchart LR
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/aadarshyadav7439/InterviewIQ.git
+git clone https://github.com/ashishjhahack/InterviewIQ.git
 cd InterviewIQ
 ```
 
