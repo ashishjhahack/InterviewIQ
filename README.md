@@ -8,8 +8,8 @@
 
 <br/>
 
-[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Visit_App-6366F1?style=for-the-badge)](https://interview-iq-mu-one.vercel.app)
-[![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/aadarshyadav7439/InterviewIQ)
+[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-Visit_App-6366F1?style=for-the-badge)](https://interview-iq-ruddy.vercel.app)
+[![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/ashishjhahack/InterviewIQ)
 
 <br/>
 
@@ -53,7 +53,7 @@ Users can choose a target company and role, create AI-powered interviews, answer
 
 <div align="center">
 
-### 👉 [**Try InterviewIQ Now**](https://interview-iq-mu-one.vercel.app) 👈
+### 👉 [**Try InterviewIQ Now**](https://interview-iq-ruddy.vercel.app/ 👈
 
 No setup needed — the app is live and ready to explore.
 
