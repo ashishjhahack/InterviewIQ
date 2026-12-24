@@ -53,7 +53,7 @@ Users can choose a target company and role, create AI-powered interviews, answer
 
 <div align="center">
 
-### 👉 [**Try InterviewIQ Now**](https://interview-iq-ruddy.vercel.app/ 👈
+### 👉 [**Try InterviewIQ Now**](https://interview-iq-ruddy.vercel.app/)👈
 
 No setup needed — the app is live and ready to explore.
 
