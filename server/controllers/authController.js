@@ -2,7 +2,7 @@ import bcrypt from "bcryptjs";
 import User from "../models/User.js";
 import jwt from "jsonwebtoken";
 
-export const signup = async (req,res)=>{
+export const signup = async (req,res)=>{   // signup function to create a new user
     try{
         const {name,email,password} = req.body;
         const existingUser = await User.findOne({email});
