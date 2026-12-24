@@ -18,7 +18,7 @@ app.use(
   cors({
     origin: [
       "http://localhost:5173",
-      "https://interview-iq-frontend-dusky.vercel.app",
+      "https://interview-iq-beta-orpin.vercel.app/",
     ],
     credentials: true,
   }),
